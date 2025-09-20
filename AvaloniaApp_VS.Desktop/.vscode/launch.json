@@ -1,0 +1,58 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": ".NET Core Launchdbg (console)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/bin/Debug/net8.0/AvaloniaApp_VS.Desktop.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "stopAtEntry": true,
+            "console": "internalConsole",
+            "pipeTransport": {
+                "pipeCwd": "${workspaceFolder}",
+                "pipeProgram": "bash",
+                "pipeArgs": ["-c"],
+                "debuggerPath": "/home/homeadmin/.var/app/com.vscodium.codium/data/codium/extensions/blipk.csharp-2.47.51-linux-x64/.debugger/netcoredbg",
+                "quoteArgs": true
+            }
+        },
+       
+        {
+            "name": ".NET Core Launch (console)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/bin/Debug/net8.0/AvaloniaApp_VS.Desktop.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "console": "internalConsole",
+            "stopAtEntry": false
+        },
+        {
+            "name": ".NET Core Attach",
+            "processId": "${command:pickProcess}",
+            "type": "coreclr",
+            "request": "attach"
+        },
+{
+            "name": ".NET Core Attach 2",
+            "type": "coreclr",
+            "processId": "${command:pickProcess}",
+            "request": "attach",
+            "internalConsoleOptions": "openOnSessionStart",
+            "pipeTransport": {
+                "pipeCwd": "${workspaceFolder}",
+                "pipeProgram": "bash",
+                "pipeArgs": ["-c"],
+                "debuggerPath": "/home/homeadmin/.var/app/com.vscodium.codium/data/codium/extensions/blipk.csharp-2.47.51-linux-x64/.debugger/netcoredbg",
+                "quoteArgs": true
+            }
+        }
+    ]
+}
